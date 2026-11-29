@@ -5,11 +5,12 @@
 
 from typing import Any, Awaitable, Dict, Literal, Optional, Union
 
+from convex.values import ConvexValue
 from typing_extensions import TypedDict
 
 class ValueResult(TypedDict):
     type: Literal["value"]
-    value: Any
+    value: ConvexValue
 
 class ConvexErrorResult(TypedDict):
     type: Literal["convexerror"]
